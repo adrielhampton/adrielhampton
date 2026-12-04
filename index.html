@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Adriel Hampton Group — Digital Acquisition for the Progressive Movement</title>
-  <meta name="description" content="Award-winning digital acquisition consultancy specializing in Meta lead ads and online-to-offline organizing infrastructure for progressive advocacy organizations. 2025 Reed Award winner.">
-  <meta property="og:title" content="The Adriel Hampton Group">
+  <title>The Adriel Hampton Group — People. Insight. Technology.</title>
+  <meta name="description" content="People. Insight. Technology. Award-winning digital acquisition consultancy specializing in Meta lead ads and online-to-offline organizing infrastructure for progressive advocacy organizations. 2025 Reed Award winner.">
+  <meta property="og:title" content="The Adriel Hampton Group — People. Insight. Technology.">
   <meta property="og:description" content="Meta lead ads and O2O infrastructure for progressive advocacy organizations. 2025 Reed Award winner.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://adrielhampton.com">
+  <meta property="og:url" content="https://adrielhampton.com/">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -19,7 +19,7 @@
         "@type": "Person",
         "@id": "https://adrielhampton.com/#adriel",
         "name": "Adriel Hampton",
-        "jobTitle": "Founder, The Adriel Hampton Group",
+        "jobTitle": "Principal Strategist, The Adriel Hampton Group",
         "description": "Award-winning digital acquisition strategist specializing in Meta lead ads and online-to-offline organizing infrastructure for progressive advocacy organizations.",
         "url": "https://adrielhampton.com",
         "email": "adriel@adrielhampton.com",
@@ -47,6 +47,7 @@
         "@id": "https://adrielhampton.com/#ahg",
         "name": "The Adriel Hampton Group",
         "alternateName": "AHG",
+        "slogan": "People. Insight. Technology.",
         "url": "https://adrielhampton.com",
         "email": "adriel@adrielhampton.com",
         "description": "Digital acquisition consultancy specializing in Meta lead ads and online-to-offline organizing infrastructure for progressive advocacy organizations, c4s, and community organizing networks.",
@@ -84,9 +85,9 @@
               "@type": "Offer",
               "itemOffered": {
                 "@type": "Service",
-                "name": "Campaign Sites on GitHub Pages",
+                "name": "Campaign Websites & Branding",
                 "url": "https://adrielhampton.com/services/static-sites-advocacy.html",
-                "description": "Static HTML campaign sites on GitHub Pages, managed through Google Sheets. Zero hosting costs, near-zero attack surface."
+                "description": "Custom campaign websites and brand identities — static HTML on GitHub Pages managed through Google Sheets, or hardened custom WordPress builds."
               }
             }
           ]
@@ -95,6 +96,14 @@
     ]
   }
   </script>
+
+  <link rel="canonical" href="https://adrielhampton.com/">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#504538">
+  <meta property="og:site_name" content="The Adriel Hampton Group">
+  <meta property="og:image" content="https://adrielhampton.com/images/adriel-hampton-hero.jpg">
+  <meta name="twitter:card" content="summary">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -220,6 +229,10 @@
       font-size: 0.68rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase;
     }
     .hero-award::before { content: '★'; }
+    .hero-tagline {
+      display: block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.22em;
+      text-transform: uppercase; color: var(--teal-dark); margin-bottom: 18px;
+    }
     .hero-h1 {
       font-family: var(--font-head); font-weight: 700;
       font-size: clamp(2.6rem, 4.8vw, 4.4rem);
@@ -308,13 +321,14 @@
     .bio-chips { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
     .bio-chip { background: var(--white); border: 1.5px solid var(--warm-rule); color: var(--body-text); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; padding: 7px 14px; }
 
-    /* TESTIMONIALS */
+    /* PROJECTS */
     .projects { padding: clamp(56px,7vw,84px) var(--gutter); background: var(--off-white); border-top: 1px solid var(--warm-rule); }
     .projects .section-h2 { margin-bottom: 28px; }
     .project { max-width: 760px; border-left: 4px solid var(--gold); padding: 4px 0 4px 20px; }
     .project-title { font-family: var(--font-head); font-weight: 700; font-size: 1.2rem; color: var(--pleather); margin-bottom: 6px; }
     .project-desc { font-size: 0.95rem; line-height: 1.7; margin-bottom: 10px; }
     .project-links a { color: var(--gold-dark); text-decoration: underline; text-underline-offset: 3px; font-weight: 600; font-size: 0.95rem; display: block; margin-bottom: 8px; }
+    /* TESTIMONIALS */
     .testimonials { padding: clamp(72px,9vw,108px) var(--gutter); background: var(--pleather-dark); }
     .testimonials .eyebrow { color: var(--gold); }
     .testimonials .section-h2 { color: var(--white); margin-bottom: 52px; }
@@ -376,6 +390,10 @@
     @media (max-width: 600px) {
       .hero-actions { flex-direction: column; align-items: flex-start; }
     }
+  
+    /* TAGLINE */
+    .footer-brand-block { display: flex; flex-direction: column; gap: 4px; }
+    .footer-tagline { font-family: var(--font-body); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey); }
   </style>
 </head>
 <body>
@@ -388,7 +406,7 @@
       </div>
       <ul class="nav-links">
         <li><a href="#services" class="hide-mobile">Services</a></li>
-        <li><a href="#about" class="hide-mobile">About</a></li>
+        <li><a href="/about/" class="hide-mobile">About</a></li>
         <li><a href="/blog/" class="hide-mobile">Blog</a></li>
         <li><a href="#contact" class="nav-cta btn">Let's Talk</a></li>
       </ul>
@@ -399,6 +417,7 @@
     <div class="hero-inner">
       <div class="hero-text">
         <div class="hero-award">2025 Reed Award — Best Use of AI Technology</div>
+        <span class="hero-tagline">People. Insight. Technology.</span>
         <h1 class="hero-h1">
           Online-to-offline<br>
           acquisition for<br>
@@ -511,7 +530,7 @@
   <section class="callout" aria-label="O2O organizing">
     <div class="callout-inner">
       <h2 class="callout-h2">
-        Everyone in 2026 is talking about<br>
+        Everyone is talking about<br>
         <span>online-to-offline organizing.</span><br>
         We've been building the infrastructure for it.
       </h2>
@@ -523,17 +542,16 @@
     <div class="bio-inner">
       <div class="bio-photo-wrap reveal">
         <div class="bio-photo">
-          <!-- TODO: Replace with second photo (action/event shot, different from hero headshot) -->
           <img
-            src="/images/adriel-hampton-bio.png"
-            alt="Adriel Hampton" width="320" height="320" loading="lazy"
+            src="/images/adriel-hampton-bio.jpg"
+            alt="Adriel Hampton, Principal Strategist of The Adriel Hampton Group" width="320" height="320" loading="lazy"
           >
         </div>
         <div class="bio-photo-offset"></div>
       </div>
       <div class="bio-content reveal reveal-delay-1">
         <h2 class="bio-name" id="bio-heading">Adriel Hampton</h2>
-        <p class="bio-role">Founder, The Adriel Hampton Group · Carlsbad, CA</p>
+        <p class="bio-role">Principal Strategist, The Adriel Hampton Group · Carlsbad, CA</p>
         <p class="bio-p">
           I'm a digital acquisition strategist with over a decade of experience running
           paid social campaigns for progressive organizations. AHG is a boutique
@@ -554,6 +572,7 @@
           <a href="https://consciousfathers.org" target="_blank" rel="noopener">Conscious Fathers</a>,
           a community resource and podcast for engaged dads.
         </p>
+        <p class="bio-p"><a href="/about/">Read the full bio →</a></p>
         <div class="bio-chips">
           <span class="bio-chip">Meta Lead Ads</span>
           <span class="bio-chip">C4 Advocacy</span>
@@ -612,11 +631,11 @@
 
   <section class="projects" id="projects" aria-labelledby="projects-heading">
     <div class="wrap">
-      <span class="eyebrow">Current Work</span>
-      <h2 class="section-h2" id="projects-heading">Active projects</h2>
+      <span class="eyebrow">Recent Work</span>
+      <h2 class="section-h2" id="projects-heading">Recent projects</h2>
       <div class="project">
         <h3 class="project-title">Independent expenditure, Los Angeles City Council District 9 (2026)</h3>
-        <p class="project-desc">Digital advertising and campaign website for an independent expenditure committee in the Nov. 3, 2026 race for L.A. City Council District 9.</p>
+        <p class="project-desc">Digital advertising and a campaign website for an independent expenditure committee in the November 2026 race for L.A. City Council District 9.</p>
         <p class="project-links">
           <a href="https://estuardomazariegos.com/jose-ugarte/">Jose Ugarte&rsquo;s record, L.A. City Council District 9</a>
           <a href="https://estuardomazariegos.com/">Estuardo Mazariegos for City Council District 9</a>
@@ -657,7 +676,7 @@
         </div>
         <div class="contact-detail-item">
           <span class="cd-label">Also builds</span>
-          <span class="cd-value">Static HTML campaign sites on GitHub Pages — fast, secure, zero hosting costs, Google Sheets-managed. In-field message testing also available as a standalone project.</span>
+          <span class="cd-value">Campaign websites and brand identities — static HTML on GitHub Pages (Google Sheets-managed, zero hosting costs) or custom WordPress. In-field message testing is also available as a standalone project.</span>
         </div>
       </div>
     </div>
@@ -665,16 +684,19 @@
 
   <footer class="footer">
     <div class="footer-inner">
-      <div class="footer-brand">AHG</div>
+      <div class="footer-brand-block">
+        <a href="/" class="footer-brand">AHG</a>
+        <span class="footer-tagline">People. Insight. Technology.</span>
+      </div>
       <ul class="footer-links">
         <li><a href="#services">Services</a></li>
-        <li><a href="#about">About</a></li>
+        <li><a href="/about/">About</a></li>
         <li><a href="/blog/">Blog</a></li>
         <li><a href="#contact">Contact</a></li>
         <li><a href="/privacy.html">Privacy</a></li>
       </ul>
       <p class="footer-copy">
-        © 2025 The Adriel Hampton Group · Carlsbad, CA ·
+        © 2026 The Adriel Hampton Group · Carlsbad, CA ·
         Citizen of the Chickasaw Nation ·
         <a href="https://consciousfathers.org" target="_blank" rel="noopener" style="color:var(--gold);border-bottom:1px solid currentColor;">consciousfathers.org</a>
       </p>
