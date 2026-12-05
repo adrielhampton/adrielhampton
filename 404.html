@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page not found — The Adriel Hampton Group</title>
+  <meta name="description" content="This page has moved or no longer exists.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#504538">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanuman:wght@400;700&family=Rubik:ital,wght@0,300;0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #ECB770; --gold-dark: #A8692E; --teal-dark: #24B0A0;
+      --grey: #B7A99A; --pleather: #504538; --pleather-dark: #2E2720;
+      --white: #FFFFFF; --off-white: #FAF8F5; --warm-rule: #EDE8E2;
+      --body-text: #5A4D42;
+      --font-head: 'Hanuman', Georgia, serif;
+      --font-body: 'Rubik', system-ui, sans-serif;
+      --max: 1180px; --prose: 720px; --gutter: clamp(20px, 5vw, 52px);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: var(--font-body); color: var(--body-text); background: var(--white); -webkit-font-smoothing: antialiased; }
+    a { color: var(--teal-dark); text-decoration: none; border-bottom: 1px solid currentColor; transition: color 0.18s; }
+    a:hover { color: var(--gold-dark); }
+
+    .nav { position: sticky; top: 0; z-index: 100; background: var(--white); border-bottom: 4px solid var(--gold); }
+    .nav-inner { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .nav-brand { display: flex; align-items: baseline; gap: 12px; border: none; }
+    .nav-ahg { font-family: var(--font-head); font-weight: 700; font-size: 1.65rem; color: var(--pleather); }
+    .nav-full-name { font-size: 0.65rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--grey); }
+    .nav-links { display: flex; align-items: center; gap: 30px; }
+    .nav-links a { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--pleather); border: none; transition: color 0.18s; }
+    .nav-links a:hover { color: var(--teal-dark); }
+    .nav-cta { background: var(--pleather) !important; color: var(--gold) !important; padding: 10px 22px; }
+    .nav-cta:hover { background: var(--gold) !important; color: var(--pleather) !important; }
+
+    .page-hero {
+      background: var(--off-white); border-bottom: 1px solid var(--warm-rule);
+      padding: clamp(48px,6vw,72px) var(--gutter);
+      position: relative;
+    }
+    .page-hero::before { content: ''; position: absolute; top: 0; left: 0; width: 7px; height: 100%; background: var(--gold); }
+    .hero-inner { max-width: var(--prose); margin: 0 auto; }
+    .page-eyebrow { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal-dark); margin-bottom: 14px; }
+    .page-h1 { font-family: var(--font-head); font-weight: 700; font-size: clamp(2rem,3.5vw,3rem); color: var(--pleather); line-height: 1.08; margin-bottom: 12px; }
+    .page-sub { font-size: 0.9rem; color: var(--grey); }
+
+    .content-wrap { padding: clamp(52px,7vw,80px) var(--gutter); }
+    .content { max-width: var(--prose); margin: 0 auto; }
+
+    .content h2 {
+      font-family: var(--font-head); font-weight: 700;
+      font-size: 1.3rem; color: var(--pleather);
+      margin: 40px 0 12px; line-height: 1.2;
+    }
+    .content h2:first-child { margin-top: 0; }
+    .content p { font-size: 0.95rem; color: var(--body-text); line-height: 1.82; margin-bottom: 16px; }
+    .content p:last-child { margin-bottom: 0; }
+
+    .footer { background: var(--pleather-dark); padding: 36px var(--gutter); border-top: 4px solid var(--gold); }
+    .footer-inner { max-width: var(--max); margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; }
+    .footer-brand { font-family: var(--font-head); font-weight: 700; font-size: 1.4rem; color: var(--gold); border: none; }
+    .footer-links { display: flex; gap: 24px; }
+    .footer-links a { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); border: none; transition: color 0.18s; }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-copy { font-size: 0.7rem; color: rgba(183,169,154,0.5); width: 100%; margin-top: 16px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.06); }
+
+    @media (max-width: 600px) { .nav-full-name { display: none; } .nav-links .hide-mobile { display: none; } }
+  
+    /* TAGLINE */
+    .footer-brand-block { display: flex; flex-direction: column; gap: 4px; }
+    .footer-tagline { font-family: var(--font-body); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey); }
+    .nav-links, .footer-links { list-style: none; }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-brand">
+        <span class="nav-ahg">AHG</span>
+        <span class="nav-full-name">The Adriel Hampton Group</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/#services" class="hide-mobile">Services</a></li>
+        <li><a href="/about/" class="hide-mobile">About</a></li>
+        <li><a href="/blog/" class="hide-mobile">Blog</a></li>
+        <li><a href="/#contact" class="nav-cta">Let's Talk</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="hero-inner">
+      <span class="page-eyebrow">404</span>
+      <h1 class="page-h1">That page isn't here anymore.</h1>
+      <p class="page-sub">This site has been rebuilt, and some older pages and posts were retired.</p>
+    </div>
+  </header>
+
+  <div class="content-wrap">
+    <div class="content">
+      <p>Here's where to go instead:</p>
+      <ul style="margin:0 0 24px 20px;list-style:disc;line-height:2">
+        <li><a href="/">Home</a>: The Adriel Hampton Group</li>
+        <li><a href="/about/">About Adriel Hampton</a></li>
+        <li><a href="/services/meta-lead-ads.html">Meta lead ads</a>, <a href="/services/message-testing.html">message testing</a>, and <a href="/services/static-sites-advocacy.html">campaign websites</a></li>
+        <li><a href="/blog/">Blog</a></li>
+      </ul>
+      <p>Looking for something specific? Email <a href="mailto:adriel@adrielhampton.com">adriel@adrielhampton.com</a>.</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand-block">
+        <a href="/" class="footer-brand">AHG</a>
+        <span class="footer-tagline">People. Insight. Technology.</span>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/#services">Services</a></li>
+        <li><a href="/about/">About</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+      <p class="footer-copy">© 2026 The Adriel Hampton Group · Carlsbad, CA · Citizen of the Chickasaw Nation</p>
+    </div>
+  </footer>
+
+</body>
+</html>
