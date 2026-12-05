@@ -21,6 +21,6 @@ Static HTML site for The Adriel Hampton Group (AHG) — *People. Insight. Techno
 - Brand: Hampton Gold `#ECB770`, teal `#36D6C3`, grey `#B7A99A`, Expensive Pleather `#504538`; Hanuman (headings) + Rubik (body).
 - Tagline: **People. Insight. Technology.** — appears in the home hero, home metadata/structured data, and every page footer.
 - Public title: Adriel Hampton, Principal Strategist.
-- Every page has a canonical URL, favicon, and Open Graph tags. Directory pages use trailing slashes (`/about/`).
+- Every page has a canonical URL, favicon (the A from the AHG logo, transparent background), and Open Graph tags. Directory pages use trailing slashes (`/about/`).
 - Photos: JPG, max ~1200px on the long edge. Avoid large PNGs.
 - When adding or changing a page, update `sitemap.xml` (`lastmod`).
