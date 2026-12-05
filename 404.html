@@ -78,6 +78,10 @@
     .footer-brand-block { display: flex; flex-direction: column; gap: 4px; }
     .footer-tagline { font-family: var(--font-body); font-size: 0.68rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--grey); }
     .nav-links, .footer-links { list-style: none; }
+  .nf-grid { display: grid; grid-template-columns: 1fr 220px; gap: 48px; align-items: center; }
+  .nf-sub { color: var(--body-text); font-size: 1rem; line-height: 1.7; max-width: 560px; margin-bottom: 12px; }
+  .nf-photo { width: 220px; height: 220px; object-fit: cover; border-radius: 50%; border: 4px solid var(--gold); }
+  @media (max-width: 700px) { .nf-grid { grid-template-columns: 1fr; } .nf-photo { width: 160px; height: 160px; order: -1; } }
   </style>
 </head>
 <body>
@@ -98,23 +102,27 @@
   </nav>
 
   <header class="page-hero">
-    <div class="hero-inner">
-      <span class="page-eyebrow">404</span>
-      <h1 class="page-h1">That page isn't here anymore.</h1>
-      <p class="page-sub">This site has been rebuilt, and some older pages and posts were retired.</p>
+    <div class="hero-inner nf-grid">
+      <div>
+        <span class="page-eyebrow">404 · Page not found</span>
+        <h1 class="page-h1">This page has gone off the grid.</h1>
+        <p class="page-sub nf-sub">I spent six years as an investigator, and I still hold a private investigator's license. I looked everywhere. It's not here.</p>
+        <p class="page-sub nf-sub">The site's been rebuilt, and some older pages and posts were retired along the way.</p>
+      </div>
+      <img class="nf-photo" src="/images/adriel-headshot-fall-2026.jpg" alt="Adriel Hampton, smiling, unbothered by your broken link" width="220" height="220">
     </div>
   </header>
 
   <div class="content-wrap">
     <div class="content">
-      <p>Here's where to go instead:</p>
+      <p>Leads worth following:</p>
       <ul style="margin:0 0 24px 20px;list-style:disc;line-height:2">
         <li><a href="/">Home</a>: The Adriel Hampton Group</li>
         <li><a href="/about/">About Adriel Hampton</a></li>
         <li><a href="/services/meta-lead-ads.html">Meta lead ads</a>, <a href="/services/message-testing.html">message testing</a>, and <a href="/services/static-sites-advocacy.html">campaign websites</a></li>
         <li><a href="/blog/">Blog</a></li>
       </ul>
-      <p>Looking for something specific? Email <a href="mailto:adriel@adrielhampton.com">adriel@adrielhampton.com</a>.</p>
+      <p>Still looking for something specific? Send the case file to <a href="mailto:adriel@adrielhampton.com">adriel@adrielhampton.com</a>.</p>
     </div>
   </div>
 
