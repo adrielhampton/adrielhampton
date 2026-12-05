@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Adriel Hampton Group — People. Insight. Technology.</title>
+  <title>The Adriel Hampton Group – People. Insight. Technology.</title>
   <meta name="description" content="People. Insight. Technology. Award-winning digital acquisition consultancy specializing in Meta lead ads and online-to-offline organizing infrastructure for progressive advocacy organizations. 2025 Reed Award winner.">
-  <meta property="og:title" content="The Adriel Hampton Group — People. Insight. Technology.">
+  <meta property="og:title" content="The Adriel Hampton Group – People. Insight. Technology.">
   <meta property="og:description" content="Meta lead ads and O2O infrastructure for progressive advocacy organizations. 2025 Reed Award winner.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://adrielhampton.com/">
@@ -33,7 +33,7 @@
           "https://www.linkedin.com/in/adrielhampton",
           "https://consciousfathers.org"
         ],
-        "award": "2025 Reed Award — Excellence in Political Campaigning: Best Use of AI Technology by a Creative Agency",
+        "award": "2025 Reed Award – Excellence in Political Campaigning: Best Use of AI Technology by a Creative Agency",
         "memberOf": {
           "@type": "Organization",
           "name": "Chickasaw Nation"
@@ -87,7 +87,7 @@
                 "@type": "Service",
                 "name": "Campaign Websites & Branding",
                 "url": "https://adrielhampton.com/services/static-sites-advocacy.html",
-                "description": "Custom campaign websites and brand identities — static HTML on GitHub Pages managed through Google Sheets, or hardened custom WordPress builds."
+                "description": "Custom campaign websites and brand identities – static HTML on GitHub Pages managed through Google Sheets, or hardened custom WordPress builds."
               }
             }
           ]
@@ -263,18 +263,17 @@
 
     /* PROOF BAR */
     .proof { background: var(--pleather-dark); }
-    .proof-inner {
-      max-width: var(--max); margin: 0 auto;
-      display: grid; grid-template-columns: repeat(4, 1fr);
+    .proof-line {
+      max-width: var(--max); margin: 0 auto; padding: 18px var(--gutter);
+      list-style: none; display: flex; flex-wrap: wrap; justify-content: center;
+      gap: 6px 28px; font-size: 0.78rem; letter-spacing: 0.02em; color: #E2DCD6; line-height: 1.5;
     }
-    .proof-cell {
-      padding: clamp(24px,3vw,40px) 24px; text-align: center;
-      border-right: 1px solid rgba(255,255,255,0.07);
+    .proof-line li { white-space: nowrap; }
+    .proof-line li::before { content: ''; display: inline-block; width: 6px; height: 6px; background: var(--gold); margin-right: 9px; vertical-align: middle; position: relative; top: -1px; }
+    @media (max-width: 700px) {
+      .proof-line { flex-direction: column; align-items: flex-start; width: fit-content; gap: 5px; }
+      .proof-line li { white-space: normal; }
     }
-    .proof-cell:last-child { border-right: none; }
-    .proof-num { font-family: var(--font-head); font-weight: 700; font-size: clamp(1.8rem,2.5vw,2.6rem); color: var(--gold); line-height: 1; margin-bottom: 8px; }
-    .proof-num.accent { color: var(--teal); }
-    .proof-label { font-size: 0.68rem; font-weight: 400; letter-spacing: 0.1em; text-transform: uppercase; color: var(--grey); line-height: 1.5; }
 
     /* MEDIA STRIP */
     .media { background: var(--white); padding: 40px var(--gutter); border-bottom: 1px solid var(--warm-rule); }
@@ -305,6 +304,13 @@
     .callout-inner { max-width: var(--max); margin: 0 auto; display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
     .callout-h2 { font-family: var(--font-head); font-weight: 700; font-size: clamp(1.7rem,2.8vw,2.5rem); color: var(--pleather); line-height: 1.12; }
     .callout-h2 span { color: var(--white); }
+    .callout-inner { grid-template-columns: 3fr 2fr; align-items: center; }
+    .callout-eyebrow { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--pleather); margin-bottom: 18px; }
+    .results-list { list-style: none; display: grid; gap: 14px; }
+    .results-list li { font-family: var(--font-head); font-weight: 700; font-size: clamp(1.2rem,1.8vw,1.55rem); color: var(--pleather); line-height: 1.25; padding-left: 26px; position: relative; }
+    .results-list li::before { content: ''; position: absolute; left: 0; top: 0.42em; width: 12px; height: 12px; background: var(--white); }
+    .callout-pitch { font-size: 1rem; color: var(--pleather); line-height: 1.6; margin-bottom: 22px; }
+    .callout-pitch strong { display: block; font-family: var(--font-head); font-size: 1.3rem; margin-bottom: 6px; }
 
     /* BIO */
     .bio { padding: clamp(72px,9vw,108px) var(--gutter); background: var(--off-white); }
@@ -366,9 +372,6 @@
       .hero-inner { grid-template-columns: 1fr; gap: 44px; }
       .hero-photo-col { max-width: 340px; }
       .hero-photo-frame-bg { display: none; }
-      .proof-inner { grid-template-columns: repeat(2, 1fr); }
-      .proof-cell:nth-child(2) { border-right: none; }
-      .proof-cell:nth-child(3) { border-right: 1px solid rgba(255,255,255,0.07); }
       .services-grid { grid-template-columns: 1fr; }
       .svc { border-right: none; }
       .callout-inner { grid-template-columns: 1fr; gap: 28px; }
@@ -410,7 +413,7 @@
   <header class="hero">
     <div class="hero-inner">
       <div class="hero-text">
-        <div class="hero-award">2025 Reed Award — Best Use of AI Technology</div>
+        <div class="hero-award">2025 Reed Award – Best Use of AI Technology</div>
         <span class="hero-tagline">People. Insight. Technology.</span>
         <h1 class="hero-h1">
           Online-to-offline<br>
@@ -418,10 +421,8 @@
           <em>the progressive<br>movement.</em>
         </h1>
         <p class="hero-sub">
-          The Adriel Hampton Group helps advocacy organizations, c4s, and community
-          organizing networks turn digital ads into real people in the room.
-          We capture email <em>and</em> phone in the same signup, so your organizers
-          can follow up the same day.
+          We write ads, buy media, and build the systems that turn clicks into people
+          in the room, on the doors, and at the polls.
         </p>
         <div class="hero-actions">
           <a href="#services" class="btn btn-primary">See Our Work</a>
@@ -441,25 +442,14 @@
     </div>
   </header>
 
-  <section class="proof" aria-label="Key metrics">
-    <div class="proof-inner">
-      <div class="proof-cell">
-        <div class="proof-num">$3–5</div>
-        <div class="proof-label">Cost per lead<br>email + phone</div>
-      </div>
-      <div class="proof-cell">
-        <div class="proof-num accent">74%</div>
-        <div class="proof-label">CPL improvement,<br>Spanish-language campaigns</div>
-      </div>
-      <div class="proof-cell">
-        <div class="proof-num">10+</div>
-        <div class="proof-label">Years running<br>progressive campaigns</div>
-      </div>
-      <div class="proof-cell">
-        <div class="proof-num">Reed</div>
-        <div class="proof-label">Award 2025<br>Digital excellence</div>
-      </div>
-    </div>
+  <section class="proof" aria-label="Track record">
+    <ul class="proof-line">
+      <li>10+ years in progressive campaigns</li>
+      <li>$5M+ in campaign budgets</li>
+      <li>30,000+ organizing signups, nearly half in Spanish</li>
+      <li>20+ organizing groups, unions, and PACs</li>
+      <li>2025 Reed Award</li>
+    </ul>
   </section>
 
   <section class="media" aria-label="Media coverage">
@@ -485,50 +475,49 @@
       <div class="services-grid">
         <div class="svc reveal reveal-delay-1">
           <div class="svc-num">01</div>
-          <h3 class="svc-title">Meta Lead Ads for Advocacy</h3>
+          <h3 class="svc-title">Creative and message testing</h3>
           <p class="svc-desc">
-            Facebook and Instagram lead forms collect email and phone in one step,
-            with no landing page for people to drop off from. We run and optimize campaigns
-            for c4 advocacy orgs, community organizing networks, tenant groups, and worker
-            organizing, in English and Spanish. Our cost per lead stays under $5, about what
-            M&amp;R's benchmarks show for email-only signups.
+            Write and produce video and static ads in English and Spanish. Test dozens of
+            messages in a week. Spend on the ones that move people.
           </p>
-          <a href="/services/meta-lead-ads.html" class="svc-link">Learn more →</a>
+          <a href="/services/message-testing.html" class="svc-link">Learn more →</a>
         </div>
         <div class="svc reveal reveal-delay-2">
           <div class="svc-num">02</div>
-          <h3 class="svc-title">Campaign Websites &amp; Branding</h3>
+          <h3 class="svc-title">Media buying</h3>
           <p class="svc-desc">
-            Campaign sites with a real brand identity behind them. Our usual build is
-            static HTML on GitHub Pages that your team edits from a Google Sheet: no
-            hosting bill, very little to hack, and no developer needed for updates.
-            We also build custom WordPress sites when you need a full CMS.
+            Buy media on Meta, streaming TV, YouTube, TikTok, and more. Scale from a
+            $10,000 test to a half-million-dollar TV campaign. $3M+ in paid media to date.
           </p>
-          <a href="/services/static-sites-advocacy.html" class="svc-link">Learn more →</a>
+          <a href="/services/meta-lead-ads.html" class="svc-link">Learn more →</a>
         </div>
         <div class="svc reveal reveal-delay-3">
           <div class="svc-num">03</div>
-          <h3 class="svc-title">In-Field Message Testing</h3>
+          <h3 class="svc-title">Technical implementation</h3>
           <p class="svc-desc">
-            Real-world A/B testing using paid social to surface what moves your audience
-            before you go door-to-door or into earned media. We test messages against
-            thousands of real social media users and deliver data visualizations comparing
-            performance across audiences — poll-like insights at a fraction of polling costs.
+            Build campaign sites, route leads to your CRM, and text each new signup
+            automatically. More than a quarter reply before an organizer calls.
           </p>
-          <a href="/services/message-testing.html" class="svc-link">Learn more →</a>
+          <a href="/services/static-sites-advocacy.html" class="svc-link">Learn more →</a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="callout" aria-label="O2O organizing">
+  <section class="callout" aria-labelledby="results-heading">
     <div class="callout-inner">
-      <h2 class="callout-h2">
-        Everyone is talking about<br>
-        <span>online-to-offline organizing.</span><br>
-        We've been building the infrastructure for it.
-      </h2>
-      <a href="#contact" class="btn btn-primary">Work With Us</a>
+      <div>
+        <span class="callout-eyebrow" id="results-heading">Results</span>
+        <ul class="results-list">
+          <li>Brought in 7,700 first-time donors for a streaming benefit.</li>
+          <li>Kept cost per phone lead under $2, in English and Spanish, for a multiyear organizing program.</li>
+          <li>Ran a $4M super PAC end to end.</li>
+        </ul>
+      </div>
+      <div class="callout-cta">
+        <p class="callout-pitch"><strong>Hire a fractional digital director.</strong> One monthly retainer covers creative, buys, and tech. A few clients at a time.</p>
+        <a href="#contact" class="btn btn-primary">Work With Us</a>
+      </div>
     </div>
   </section>
 
@@ -651,8 +640,8 @@
           <span class="cd-value">C4 advocacy orgs · Community organizing networks · Tenant &amp; housing justice · Worker organizing · Immigrant rights campaigns</span>
         </div>
         <div class="contact-detail-item">
-          <span class="cd-label">Retainer range</span>
-          <span class="cd-value">$3,000 – $5,000 / month</span>
+          <span class="cd-label">How we work</span>
+          <span class="cd-value">One monthly retainer covers creative, buys, and tech</span>
         </div>
         <div class="contact-detail-item">
           <span class="cd-label">Based in</span>
@@ -660,7 +649,7 @@
         </div>
         <div class="contact-detail-item">
           <span class="cd-label">Also builds</span>
-          <span class="cd-value">Campaign websites and brand identities — static HTML on GitHub Pages (Google Sheets-managed, zero hosting costs) or custom WordPress. In-field message testing is also available as a standalone project.</span>
+          <span class="cd-value">Campaign websites and brand identities – static HTML on GitHub Pages (Google Sheets-managed, zero hosting costs) or custom WordPress. In-field message testing is also available as a standalone project.</span>
         </div>
       </div>
     </div>
